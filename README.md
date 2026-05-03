@@ -1,8 +1,10 @@
 # Kernel Operator for PDEs
 
-This repository contains the implementation and numerical experiments for the paper:
+This repository contains the implementation of the kernel operator method for learning PDE solution operators, together with the numerical experiments reported in the paper
 
-**Kernel Learning of PDE Solution Operators**
+*Kernel Learning of PDE Solution Operators*.
+
+The code includes experiments on the Helmholtz equation, heat equation, Darcy flow, and Schrödinger equation, as well as comparisons with Green operator learning methods.
 
 ## Structure
 
